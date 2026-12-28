@@ -45,48 +45,6 @@ Forkful/
 ├── vite.config.ts
 └── README.md
 ```
-
-## Getting Started
-
-### Prerequisites
-
-- Node.js
-- npm
-
-### Installation
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/vanshmkj/Forkful.git
-   ```
-
-2. Navigate to the project folder:
-
-   ```bash
-   cd Forkful
-   ```
-
-3. Install dependencies:
-
-   ```bash
-   npm install
-   ```
-
-4. Start the development server:
-
-   ```bash
-   npm run dev
-   ```
-
-5. Open the local URL displayed in your terminal.
-
-### Build for Production
-
-```bash
-npm run build
-```
-
 ## Current Project Scope
 
 Forkful currently focuses on the frontend experience and client-side interactions. Authentication, payment processing, persistent orders, and production backend functionality are not yet fully implemented.
