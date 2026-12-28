@@ -46,23 +46,6 @@ Forkful/
 └── README.md
 ```
 
-## Screenshots
-
-### Homepage
-![Forkful Homepage](screenshots/homepage.png)
-
-### Restaurant Listing
-![Restaurant Listing](screenshots/restaurants.png)
-
-### Restaurant Menu
-![Restaurant Menu](screenshots/restaurant-menu.png)
-
-### Shopping Cart
-![Shopping Cart](screenshots/cart.png)
-
-### Checkout
-![Checkout](screenshots/checkout.png)
-
 ## Getting Started
 
 ### Prerequisites
